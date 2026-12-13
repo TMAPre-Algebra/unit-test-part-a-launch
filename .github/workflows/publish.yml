@@ -2,7 +2,7 @@ name: Publish Part A test
 
 on:
   schedule:
-    - cron: "15 15 15 12 *"
+    - cron: "30 14 15 12 *"
 
 permissions:
   contents: read
